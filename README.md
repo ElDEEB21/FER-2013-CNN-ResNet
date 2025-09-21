@@ -223,6 +223,7 @@ pip install numpy
 
 ### Running the Notebooks
 
+#### Local Environment:
 1. **Custom CNN Approach**:
    ```bash
    jupyter notebook fer2013-face-emotion-detection.ipynb
@@ -232,6 +233,12 @@ pip install numpy
    ```bash
    jupyter notebook face-emotion-detection-custom-resnet50v2.ipynb
    ```
+
+#### Kaggle (Online - Recommended):
+1. **Custom CNN Approach**: [Face Emotion Detection - Custom CNN](https://www.kaggle.com/code/abdoreldeeb/face-emotion-detection-custom-cnn)
+2. **Transfer Learning Approach**: [Face Emotion Detection - Custom ResNet50V2](https://www.kaggle.com/code/abdoreldeeb/face-emotion-detection-custom-resnet50v2)
+
+> 💡 **Tip**: The Kaggle versions are ready to run with the dataset already configured and free GPU access!
 
 ### Dataset Setup
 - Download FER-2013 dataset from [Kaggle](https://www.kaggle.com/datasets/msambare/fer2013)
@@ -286,9 +293,12 @@ Both notebooks include comprehensive visualizations:
 ## 📚 References and Resources
 
 1. **Dataset**: [FER-2013 Facial Expression Recognition Challenge](https://www.kaggle.com/datasets/msambare/fer2013)
-2. **Transfer Learning**: [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
-3. **Computer Vision**: [Deep Learning for Computer Vision](https://www.deeplearningbook.org/)
-4. **TensorFlow Documentation**: [Transfer Learning Guide](https://www.tensorflow.org/tutorials/images/transfer_learning)
+2. **Kaggle Notebooks**: 
+   - [Custom CNN Implementation](https://www.kaggle.com/code/abdoreldeeb/face-emotion-detection-custom-cnn)
+   - [Transfer Learning Implementation](https://www.kaggle.com/code/abdoreldeeb/face-emotion-detection-custom-resnet50v2)
+3. **Transfer Learning**: [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
+4. **Computer Vision**: [Deep Learning for Computer Vision](https://www.deeplearningbook.org/)
+5. **TensorFlow Documentation**: [Transfer Learning Guide](https://www.tensorflow.org/tutorials/images/transfer_learning)
 
 ## 🤝 Contributing
 
@@ -301,6 +311,7 @@ Feel free to contribute to this project by:
 ---
 
 **Author**: Abdulrahman Eldeeb  
+**LinkedIn**: [Abd El-Rahman Eldeeb](https://www.linkedin.com/in/abd-el-rahman-eldeeb/)  
 **Course**: Computer Vision  
 **Focus**: Deep Learning for Emotion Recognition  
 **Date**: 2025
